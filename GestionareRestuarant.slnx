@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GestionareRestuarant/GestionareRestuarant.csproj" />
+  <Project Path="RestaurantModele/RestaurantModele.csproj" />
+</Solution>
